@@ -1,0 +1,537 @@
+x<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prominent theme — documentation</title>
+<style>
+  *{box-sizing:border-box}
+  :root{--ink:#141414;--muted:#5c5850;--line:#e5e0d8;--bg:#fdfcfa;--soft:#f6f3ee;--accent:#3f4536}
+  body{margin:0;font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  .wrap{display:grid;grid-template-columns:264px minmax(0,1fr);gap:56px;max-width:1180px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;align-self:start;max-height:100vh;overflow-y:auto;padding:40px 0;font-size:14px}
+  nav a{display:block;color:var(--muted);text-decoration:none;padding:3px 0}
+  nav a:hover{color:var(--ink)}
+  nav strong{display:block;margin:20px 0 6px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+  main{padding:40px 0 120px;max-width:760px}
+  h1{font-size:34px;line-height:1.2;margin:0 0 8px}
+  h2{font-size:24px;margin:56px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+  h3{font-size:17px;margin:32px 0 6px}
+  h4{font-size:15px;margin:22px 0 4px;color:var(--accent)}
+  p,li{color:#2c2a26}
+  .lede{font-size:18px;color:var(--muted);margin-bottom:32px}
+  code{background:var(--soft);padding:1px 5px;border-radius:3px;font-size:.88em;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14.5px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-weight:600;background:var(--soft)}
+  .note{background:var(--soft);border-left:3px solid var(--accent);padding:12px 16px;margin:18px 0;font-size:15px}
+  .note strong{color:var(--accent)}
+  ul,ol{padding-left:20px}
+  li{margin:3px 0}
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+  @media(max-width:860px){.wrap{grid-template-columns:1fr;gap:0}nav{position:static;max-height:none;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <strong>Start</strong>
+  <a href="#install">Installing the theme</a>
+  <a href="#anatomy">How the theme is organised</a>
+  <a href="#images">Image sizes at a glance</a>
+
+  <strong>Theme settings</strong>
+  <a href="#s-logo">Logo</a>
+  <a href="#s-colors">Colors</a>
+  <a href="#s-type">Typography</a>
+  <a href="#s-layout">Layout</a>
+  <a href="#s-buttons">Buttons &amp; inputs</a>
+  <a href="#s-cards">Cards &amp; product cards</a>
+  <a href="#s-cart">Cart</a>
+  <a href="#s-search">Search</a>
+  <a href="#s-motion">Animations &amp; motion</a>
+  <a href="#s-social">Social &amp; back to top</a>
+
+  <strong>Header &amp; footer</strong>
+  <a href="#header">Header</a>
+  <a href="#mega">Mega menu</a>
+  <a href="#announce">Announcement bar</a>
+  <a href="#dock">Mobile bottom menu</a>
+  <a href="#footer">Footer</a>
+
+  <strong>Home page sections</strong>
+  <a href="#hero">Slideshow &amp; image banner</a>
+  <a href="#video-banner">Video banner</a>
+  <a href="#spotlight">Product spotlight 3D</a>
+  <a href="#collage">Collage</a>
+  <a href="#promo-tiles">Promo tiles</a>
+  <a href="#collection-list">Collection list</a>
+  <a href="#featured-collection">Featured collection</a>
+  <a href="#shop-the-look">Shop the look</a>
+  <a href="#hotspots">Image hotspots</a>
+  <a href="#shoppable">Shoppable videos</a>
+  <a href="#social-proof">Reviews &amp; social proof</a>
+  <a href="#content-sections">Content sections</a>
+  <a href="#conversion">Conversion sections</a>
+
+  <strong>Store pages</strong>
+  <a href="#product">Product page</a>
+  <a href="#product-blocks">Product page blocks</a>
+  <a href="#collection">Collection page</a>
+  <a href="#cart-drawer">Cart drawer</a>
+  <a href="#blog">Blog &amp; article</a>
+  <a href="#wishlist">Wishlist</a>
+  <a href="#contact">Contact form</a>
+  <a href="#other-pages">Search, 404, cart page</a>
+
+  <strong>Extras</strong>
+  <a href="#overlays">Popup, age check, chat</a>
+  <a href="#apps">Working with apps</a>
+  <a href="#darkmode">Dark mode</a>
+  <a href="#faq">FAQ</a>
+  <a href="#support">Support</a>
+  <a href="./support.html">Contact support &rarr;</a>
+</nav>
+
+<main>
+
+<h1>Prominent</h1>
+<p class="lede">Everything you need to set up, customise and get the most out of the theme. If something here doesn't match what you see in your theme editor, you may be on an older version — check Online Store → Themes for an update.</p>
+
+<h2 id="install">Installing the theme</h2>
+<ol>
+  <li>In your Shopify admin go to <strong>Online Store → Themes</strong>.</li>
+  <li>Find Prominent under <strong>Theme library</strong> and click <strong>Add</strong>. It installs as a draft — your live store is untouched.</li>
+  <li>Click <strong>Customize</strong> to open the theme editor.</li>
+  <li>When you're happy, click <strong>Publish</strong>.</li>
+</ol>
+<div class="note"><strong>Before you publish.</strong> The theme arrives with placeholder content so you can see how each section is meant to look. Work through the home page section by section and swap in your own images, headings and collections. Anything you leave empty simply doesn't render — the theme never shows a broken block.</div>
+
+<h3>Updating later</h3>
+<p>Theme updates install as a new draft alongside your current one. Your content lives in your Shopify admin (products, collections, pages, menus) and is picked up automatically, but <em>section settings are not carried across</em>. Set the new version up, preview it, then publish. Never edit your live theme directly — duplicate it first.</p>
+
+<h2 id="anatomy">How the theme is organised</h2>
+<p>Three layers, and knowing which is which saves a lot of hunting:</p>
+<table>
+  <tr><th>Layer</th><th>Where</th><th>What it controls</th></tr>
+  <tr><td><strong>Theme settings</strong></td><td>Gear icon, bottom left of the editor</td><td>Store-wide: fonts, colours, corner radius, product card style, cart behaviour. Change once, applies everywhere.</td></tr>
+  <tr><td><strong>Sections</strong></td><td>The list in the left panel</td><td>A band of content on a page. Add, remove, reorder by dragging.</td></tr>
+  <tr><td><strong>Blocks</strong></td><td>Nested inside a section</td><td>The repeating items within a section — a slide, a tile, a review, a product page module.</td></tr>
+</table>
+<p>Almost every section shares the same four settings at the bottom: <strong>Color scheme</strong>, <strong>Top padding</strong> and <strong>Bottom padding</strong>. Alternating colour schemes down a page is the quickest way to make it feel considered rather than flat.</p>
+
+<h3>Colour schemes</h3>
+<p>The theme ships six schemes. Each one defines a background, text colour, button colour, button label, outline and shadow. Because every section picks a scheme rather than individual colours, you can restyle the whole store from one place and nothing goes out of step. Schemes are edited in <strong>Theme settings → Colors</strong>.</p>
+
+<h2 id="images">Image sizes at a glance</h2>
+<p>Every image setting in the theme tells you its recommended size in the help text underneath. The most-used ones:</p>
+<table>
+  <tr><th>Where</th><th>Size</th><th>Notes</th></tr>
+  <tr><td>Slideshow — desktop</td><td>2400 × 1000 px</td><td>12:5. Keep every slide identical.</td></tr>
+  <tr><td>Slideshow — mobile</td><td>828 × 1104 px</td><td>3:4 portrait.</td></tr>
+  <tr><td>Product images</td><td>2048 × 2048 or 1600 × 2000 px</td><td>Same ratio for every image, or the grid jumps.</td></tr>
+  <tr><td>Collection images</td><td>900 × 900 or 900 × 1200 px</td><td></td></tr>
+  <tr><td>Collage — large tile</td><td>1200 × 1000 px</td><td>Small 700 × 500, tall 700 × 1000.</td></tr>
+  <tr><td>Shoppable video</td><td>1080 × 1920 px</td><td>9:16, MP4, 10–30 s, under 20 MB.</td></tr>
+  <tr><td>Logo</td><td>450 × 150 px</td><td>Transparent PNG or SVG.</td></tr>
+  <tr><td>Favicon</td><td>96 × 96 px</td><td>Square PNG.</td></tr>
+</table>
+<div class="note"><strong>Keep files small.</strong> Most image settings suggest a maximum file size. Staying under it is the single biggest thing you can do for your store's speed score. Export as WebP where you can, JPG otherwise, and avoid PNG for photographs.</div>
+
+<h2 id="s-logo">Theme settings → Logo</h2>
+<table>
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Logo</td><td>Used in the header, footer and Shopify emails. Transparent PNG or SVG, 450 × 150 px.</td></tr>
+  <tr><td>Light logo (for dark backgrounds)</td><td>Optional. Shown on dark colour schemes and over a transparent header. Same dimensions.</td></tr>
+  <tr><td>Desktop logo width / Mobile logo width</td><td>Display width in pixels.</td></tr>
+  <tr><td>Favicon</td><td>96 × 96 px square PNG, scaled down to 32 × 32.</td></tr>
+  <tr><td>Show in header</td><td><em>Logo only</em>, <em>Store name only</em>, or <em>Logo and store name</em> stacked as one lockup. If no logo is uploaded the store name shows regardless.</td></tr>
+</table>
+<p>Whether the brand sits centred or to the left is a separate setting — <strong>Header → Desktop layout</strong>.</p>
+
+<h2 id="s-colors">Theme settings → Colors</h2>
+<p>Two parts. The six <strong>colour schemes</strong> define the backgrounds and text used across sections. Below them sit the accent colours, which are semantic — they mean something rather than just looking a certain way:</p>
+<ul>
+  <li><strong>Sale price and savings text</strong>, <strong>Sale badge background</strong>, <strong>Sale badge text</strong></li>
+  <li><strong>Sold-out badge background</strong>, <strong>'New' badge background</strong></li>
+  <li><strong>Star ratings</strong></li>
+  <li><strong>Success / in stock</strong> and <strong>Error / urgency</strong></li>
+</ul>
+<p>These stay consistent whichever colour scheme a section uses, so a sale price always reads as a sale price.</p>
+
+<h2 id="s-type">Theme settings → Typography</h2>
+<table>
+  <tr><th>Setting</th><th>What it does</th></tr>
+  <tr><td>Heading font</td><td>Serif faces such as Cormorant or EB Garamond give an editorial, luxury feel. Grotesques such as Work Sans or Archivo read modern-premium.</td></tr>
+  <tr><td>Heading size scale</td><td>Scales every heading proportionally. 100 is the design default.</td></tr>
+  <tr><td>Uppercase headings</td><td></td></tr>
+  <tr><td>Heading letter spacing</td><td>In hundredths of an em. A little positive tracking suits uppercase headings; leave at 0 for serifs.</td></tr>
+  <tr><td>Body font / Body size scale</td><td></td></tr>
+</table>
+
+<h2 id="s-layout">Theme settings → Layout</h2>
+<p><strong>Maximum page width</strong> caps how wide content grows on large monitors. <strong>Default space between sections</strong> sets the rhythm of the page — individual sections can still override it with their own padding. <strong>Grid gap</strong> controls the space between cards in product and content grids.</p>
+
+<h2 id="s-buttons">Theme settings → Buttons &amp; inputs</h2>
+<p><strong>Button corner radius</strong> is the fastest way to change the theme's personality — 0 reads architectural, 40 reads soft and contemporary. Also here: <strong>Uppercase button labels</strong>, <strong>Outline button border thickness</strong> and <strong>Input corner radius</strong>.</p>
+
+<h2 id="s-cards">Theme settings → Cards &amp; Product cards</h2>
+<p><strong>Cards</strong> covers the shared look: corner radius, borders, hover shadow.</p>
+<p><strong>Product cards</strong> controls what every product card shows, everywhere in the store:</p>
+<table>
+  <tr><th>Setting</th><th>Notes</th></tr>
+  <tr><td>Image aspect ratio</td><td>Adapt to image, square, portrait 3:4 or landscape 4:3. Upload everything at one ratio or the grid will look uneven.</td></tr>
+  <tr><td>Show second image on hover</td><td>Uses the product's second image.</td></tr>
+  <tr><td>Show vendor</td><td></td></tr>
+  <tr><td>Show product rating</td><td>Reads the <code>reviews.rating</code> metafield, which review apps like Judge.me, Loox and Okendo fill in.</td></tr>
+  <tr><td>Show placeholder stars when no rating data</td><td>Five empty stars with no count, until a review app supplies real data.</td></tr>
+  <tr><td>Quick add to cart</td><td>None, a button below the card, or an icon on the image.</td></tr>
+  <tr><td>Show color swatches</td><td>Reads variant options named <em>Color</em> or <em>Colour</em> and renders clickable dots.</td></tr>
+  <tr><td>Show wishlist heart</td><td></td></tr>
+  <tr><td>Sale badge style</td><td>Percentage, amount saved, or plain text.</td></tr>
+  <tr><td>Show 'New' badge for products published within</td><td>In days. Set 0 to disable. You can also force it on any product with the tag <code>new</code>.</td></tr>
+</table>
+
+<h2 id="s-cart">Theme settings → Cart</h2>
+<table>
+  <tr><th>Setting</th><th>Notes</th></tr>
+  <tr><td>Cart type</td><td>Drawer (recommended) or a full cart page.</td></tr>
+  <tr><td>Show free shipping progress bar</td><td>A bar in the cart showing how far the shopper is from free shipping.</td></tr>
+  <tr><td>Free shipping threshold</td><td>In your store currency. <strong>This must match a real shipping rate</strong> you've set in Settings → Shipping, or the cart will promise something checkout doesn't deliver.</td></tr>
+  <tr><td>Show vendor on line items</td><td></td></tr>
+</table>
+<div class="note"><strong>Setting the threshold.</strong> A useful starting point is your average order value multiplied by about 1.3 — high enough that shoppers add an item to reach it, low enough that they believe they can. Set it below your cheapest product and it does nothing at all.</div>
+
+<h2 id="s-search">Theme settings → Search</h2>
+<p><strong>Enable predictive search</strong> turns on the as-you-type suggestions drawer. <strong>Show price in suggestions</strong> and <strong>Show vendor in suggestions</strong> control what each result displays.</p>
+
+<h2 id="s-motion">Theme settings → Animations &amp; Header &amp; showcase motion</h2>
+<p><strong>Animations</strong> has two switches: <em>Reveal sections on scroll</em> and <em>Subtle hover animations</em>. Both respect a visitor's reduced-motion preference automatically, so you don't need to worry about accessibility here.</p>
+<p><strong>Header &amp; showcase motion</strong> is where the theme's signature movement lives:</p>
+<ul>
+  <li><strong>Menu style</strong> — <em>Simple (flat)</em> keeps a flat underline menu. <em>Elevated (3D glass)</em> adds translucency, layered shadow and raised pill links.</li>
+  <li>Three showcase rows can each scroll horizontally with their own autoscroll interval: <em>"Why you'll love it"</em>, <em>Customer reviews</em>, and <em>"Loved by thousands"</em> photos. Setting an interval to 0 turns that autoscroll off.</li>
+  <li><strong>Reviews slide over each other</strong> stacks review cards so the focused one sits in front of its neighbours.</li>
+  <li><strong>Highlight the focused card in 3D</strong> lifts whichever card is centred.</li>
+</ul>
+<p>All of these pause on hover, on touch, when scrolled off screen, and for reduced-motion visitors.</p>
+
+<h2 id="s-social">Theme settings → Social media &amp; Back to top</h2>
+<p><strong>Social media</strong> takes full URLs for Instagram, Facebook, YouTube, TikTok, X, Pinterest, LinkedIn, Snapchat, Telegram and Vimeo. Only the ones you fill in appear. The Instagram URL also becomes the default link for the Instagram gallery section.</p>
+<p><strong>Back to top</strong> can be shown bottom-left or bottom-right. It automatically sits above the mobile dock. If you're using the chat bubble on the right, put this one on the left.</p>
+
+<h2 id="header">Header</h2>
+<table>
+  <tr><th>Setting</th><th>Notes</th></tr>
+  <tr><td>Menu</td><td>Which navigation menu to use. Build menus in Admin → Content → Menus.</td></tr>
+  <tr><td>Desktop layout</td><td><em>Logo center, menu left</em> or <em>Logo left, menu inline</em>.</td></tr>
+  <tr><td>Sticky header</td><td>Always sticky, show on scroll up, or not sticky.</td></tr>
+  <tr><td>Transparent over first section on home page</td><td>Looks best over a full-width image or video banner. Pair with the light logo for dark imagery.</td></tr>
+  <tr><td>Transparent header text color</td><td>Light or dark, for the transparent state.</td></tr>
+  <tr><td>Show dark mode toggle</td><td>A moon/sun button switching the whole store between light and dark. On phones it moves into the menu drawer. The visitor's choice is remembered; everyone starts on light.</td></tr>
+  <tr><td>Show search / Show account / Show wishlist</td><td>Header icons.</td></tr>
+  <tr><td>Account dropdown when logged in</td><td>Orders, addresses and log out without leaving the page.</td></tr>
+  <tr><td>Wishlist page</td><td>Create a page using the <code>wishlist</code> template, then select it here.</td></tr>
+  <tr><td>Cart icon</td><td>Bag or cart.</td></tr>
+  <tr><td>Search placeholder / Popular searches</td><td>Popular searches is a comma-separated list shown in the empty search drawer.</td></tr>
+  <tr><td>Support link text / Support link</td><td>Shown at the bottom of the mobile menu drawer.</td></tr>
+</table>
+
+<h2 id="mega">Mega menu</h2>
+<p>A mega menu is a <em>block</em> inside the Header section. It turns one top-level menu item into a full-width panel with columns and featured content.</p>
+<h4>Setting one up</h4>
+<ol>
+  <li>Build the navigation first, in <strong>Admin → Content → Menus</strong>. The menu item you want to expand needs sub-items, and each of those can have its own sub-items. Those three levels become: the trigger, the column headings, and the links inside each column.</li>
+  <li>In the theme editor, open <strong>Header</strong> and add a <strong>Mega menu</strong> block.</li>
+  <li>Set <strong>Menu item title</strong> to the <em>exact</em> title of the top-level item — if the menu says "Shop", type <code>Shop</code>. This is the most common thing to get wrong; a mismatch means the panel silently doesn't appear.</li>
+  <li>Optionally add featured content on the right: <strong>Promo image 1</strong> and <strong>Promo image 2</strong> with labels and links (600 × 750 px, 4:5), or set <strong>Or feature products from collection</strong> to show the first two products from a collection instead.</li>
+</ol>
+<p>Add one block per menu item that should have a mega panel. Menu items with sub-links but no matching block fall back to a simple dropdown.</p>
+
+<h2 id="announce">Announcement bar</h2>
+<p>Three styles: <em>Static</em> shows only the first message, <em>Auto-rotate messages</em> cycles them on the rotation interval, <em>Continuous scrolling</em> runs them as a marquee with its own speed, direction and gap. Marquee pauses on hover if you want it to.</p>
+<p>Each <strong>Message</strong> block has text, an optional link and an icon (truck, sparkle, gift, flame, shield, returns, clock, tag, leaf, medal). <strong>Show close button</strong> lets a visitor hide the bar for the rest of their visit.</p>
+<p>The <strong>utility links</strong> group adds small links on the desktop bar — an order-tracking link on the left, up to two on the right. These only show in static and rotate styles.</p>
+
+<h2 id="dock">Mobile bottom menu</h2>
+<p>An app-style bar fixed to the bottom of the screen on phones. Up to five item blocks, each with an <strong>Action</strong>: open a link, open the menu drawer, open search, open cart, account, or wishlist. Choose a label and an icon per item. <strong>Hide when scrolling down</strong> gets it out of the way while browsing.</p>
+
+<h2 id="footer">Footer</h2>
+<p>Built from blocks laid out on a twelve-column grid — each block has a <strong>Width (columns of 12)</strong> setting, so three blocks of 4, or 4 + 2 + 2 + 4, both fill a row.</p>
+<table>
+  <tr><th>Block</th><th>Contains</th></tr>
+  <tr><td>Brand / text</td><td>Logo toggle, heading, text</td></tr>
+  <tr><td>Menu</td><td>Heading plus a menu. Use a different menu for each column, or both columns show the same links.</td></tr>
+  <tr><td>Newsletter</td><td>Heading, text, input placeholder</td></tr>
+  <tr><td>Social icons</td><td>Reads the URLs from Theme settings → Social media</td></tr>
+  <tr><td>Contact info</td><td>Address, phone, email, hours</td></tr>
+  <tr><td>Image / badge</td><td>Certificates, press badges, app store buttons. 440 × 220 px PNG.</td></tr>
+</table>
+<p>Section-level settings: <strong>Show payment icons</strong>, <strong>Show policy links</strong> (pulls your Settings → Policies automatically), <strong>Show country and language selectors</strong>, <strong>Show Follow on Shop button</strong>, <strong>Copyright suffix</strong> and a <strong>Company / compliance line</strong> for registration or VAT numbers.</p>
+<div class="note"><strong>Don't duplicate your policies.</strong> Turn <em>Show policy links</em> on and let Shopify supply them — it links the real <code>/policies/…</code> URLs, which checkout also uses. Creating separate policy pages and linking those instead leaves you maintaining two copies that drift apart.</div>
+
+<h2 id="hero">Slideshow &amp; image banner</h2>
+<h3>Slideshow</h3>
+<p>The full-width hero. Two styles: <strong>Editorial</strong> gives progress bars, a pause control and a ring arrow, and always cross-fades. <strong>Classic</strong> uses simple arrows and lets you pick <em>Fade</em> or <em>Slide</em> for the transition. <strong>Accent colour</strong> drives the progress ring and the hero's primary button. <strong>Auto-rotate every</strong> takes seconds, 0 to disable. <strong>Height</strong> runs from <em>Adapt to first image</em> through to <em>Full screen</em>.</p>
+<p>Each <strong>Slide</strong> block takes a desktop image (2400 × 1000 px) and an optional mobile image (828 × 1104 px), an eyebrow, heading, text and up to two buttons. <strong>Content position</strong> places the text block, <strong>Text color</strong> switches between light and dark type, and <strong>Overlay darkness</strong> adds a scrim so the words stay readable over a busy photo.</p>
+<div class="note"><strong>Two things worth knowing.</strong> Keep every slide the same image size or the hero height will jump between slides. And upload a mobile image — a landscape hero cropped to a phone screen loses whatever the shot was actually about, and the mobile image is what a phone visitor loads, so it's also the fastest path to a good speed score.</div>
+
+<h3>Image banner</h3>
+<p>A single-image band, built from blocks rather than fixed fields: <strong>Eyebrow</strong>, <strong>Heading</strong> (large, extra large or medium), <strong>Text</strong>, <strong>Buttons</strong> (two, each solid or outline) and <strong>Countdown</strong>, which takes an end date as <code>YYYY-MM-DD HH:MM</code> in the visitor's local time and hides itself once passed.</p>
+<p>Section settings cover banner height, overlay darkness, a nine-position content grid, light or dark text, <strong>Show content in a box</strong>, and <strong>Show content below image on mobile</strong> — useful when the text won't sit legibly over a photo on a narrow screen.</p>
+<p><strong>Image loading</strong> matters for speed: set it to <em>Eager</em> only if this is the first section on the page, and <em>Lazy</em> otherwise.</p>
+
+<h2 id="video-banner">Video banner</h2>
+<p>A video hero. Sources are tried in order: Shopify-hosted video first, then a YouTube/Vimeo URL, then a direct <code>.mp4</code> URL. Shopify-hosted is the best of the three — no third-party branding and the most reliable autoplay.</p>
+<p>Supply a <strong>Poster / fallback image</strong> (1920 × 1080 JPG) so there's something on screen while the video loads. A separate <strong>Mobile video</strong> group takes a vertical 1080 × 1920 file and its own poster.</p>
+<p>Content sits on top: eyebrow, heading with size choice, text, one button, and light or dark text over an adjustable overlay. Videos play muted, so don't rely on audio to carry the message.</p>
+
+<h2 id="spotlight">Product spotlight 3D</h2>
+<p>A scroll-driven hero for a single product. The stage pins in place while the page scrolls, and each feature step swings the product through a different arc and switches to that step's photograph — the effect is walking around the object.</p>
+<h4>Setting it up</h4>
+<ol>
+  <li>Choose the <strong>Product</strong>.</li>
+  <li>Add three to five <strong>Feature step</strong> blocks. Each takes an <strong>Angle image</strong> — that step's view of the product, from the front, side, a detail, the back — at 1000 × 1250 px (4:5), plus a heading and a short paragraph.</li>
+  <li>Set <strong>Scroll length per step</strong>. Longer feels slower and more cinematic; shorter keeps the page moving.</li>
+  <li><strong>Show product card</strong> adds price and a link so the section can convert, not just impress.</li>
+</ol>
+<div class="note"><strong>The photography is the whole section.</strong> Shoot the product on the same background, at the same distance, with the same lighting, and rotate it between frames. If the shots don't line up the "turnaround" reads as a slideshow instead. If you leave the angle images empty the section falls back to the product's own photos in order, which works but rarely as well.</div>
+
+<h2 id="collage">Collage</h2>
+<p>An editorial mosaic mixing images, video, products and collections. The classic arrangement is one <em>Large</em> tile plus two to four small ones.</p>
+<p>Four block types — <strong>Image tile</strong>, <strong>Video tile</strong>, <strong>Product tile</strong> and <strong>Collection tile</strong> — and each takes a <strong>Tile size</strong> of Large (2×2), Wide (2×1), Tall (1×2) or Small (1×1). Image sizes follow the tile: 1200 × 1000 for large, 700 × 500 small, 700 × 1000 tall. Video tiles play muted and want a poster image.</p>
+<p><strong>Phone layout</strong> decides what happens below 750 px: <em>Swipe row</em> lays the tiles out as a horizontal strip with the centred tile raised, <em>Stacked</em> keeps the mosaic.</p>
+
+<h2 id="promo-tiles">Promo tiles</h2>
+<p>A grid of linked promotional cards. Each <strong>Tile</strong> has an image, an image ratio, a <strong>Tile emphasis</strong> (normal, tall across two rows, or wide across two columns), an optional <strong>Badge</strong> for a corner label like "New" or "-30%", eyebrow, heading, text and a link. <strong>Text position</strong> and <strong>Image overlay</strong> control legibility over the photo.</p>
+<p>Section-level: columns on desktop, gap, full width, and the same swipe-row-or-stacked phone choice.</p>
+
+<h2 id="collection-list">Collection list</h2>
+<p>Your categories, as cards. <strong>Layout</strong> is grid or carousel. <strong>Card style</strong> offers <em>Title below image</em>, <em>Title over image</em>, or <em>Round</em> category bubbles — round always uses square images regardless of the ratio setting.</p>
+<p>Each <strong>Collection</strong> block can override the collection's own image and title, which is useful when your merchandising names differ from your customer-facing ones. <strong>Show product count</strong> and <strong>Show arrow after title</strong> are optional finishes.</p>
+
+<h2 id="featured-collection">Featured collection</h2>
+<p>A row or grid of products from one collection. <strong>Maximum products</strong> caps how many appear; in carousel layout the rest are reachable by scrolling, in grid layout they're simply not shown — so if you set 12 and use a three-column grid, check the number divides sensibly.</p>
+<p><strong>Peek next card on mobile</strong> leaves part of the following card visible, which is the clearest possible signal that a row scrolls. <strong>Autoplay carousel</strong> takes seconds, 0 for off. <strong>Show 'View all' button below</strong> plus a custom <strong>'View all' label</strong> gives the section an exit to the full collection.</p>
+
+<h2 id="shop-the-look">Shop the look</h2>
+<p>A lifestyle photograph with a pin on each product. Clicking a pin swaps the card shown alongside.</p>
+<ol>
+  <li>Upload the <strong>Lifestyle image</strong> — 1800 × 1500 px (6:5). Leave some breathing room around each product so the pins don't land on a busy edge.</li>
+  <li>Add a <strong>Pinned product</strong> block per item, choose the product, then set <strong>Pin — across</strong> and <strong>Pin — down</strong> as percentages to place it.</li>
+  <li>A block can work without a product too — fill in <strong>Card image</strong>, <strong>Card title</strong> and <strong>Card price</strong> manually for something you don't sell directly.</li>
+</ol>
+<p><strong>Image side</strong> puts the photo left or right on desktop. <strong>Advance every</strong> cycles the pins automatically. <strong>Active pin colour</strong> should contrast with your photograph, not your brand palette.</p>
+
+<h2 id="hotspots">Image hotspots</h2>
+<p>Similar idea, different use: pin products <em>or</em> notes onto an image. Each <strong>Hotspot</strong> block takes horizontal and vertical positions and then either a product, or a <strong>note title</strong> and <strong>note text</strong> — good for annotating materials, ingredients or construction details rather than selling.</p>
+
+<h2 id="shoppable">Shoppable videos</h2>
+<p>Reels-style vertical videos, each tagged with a product. Tapping a tile opens a fullscreen story player with swipe, sound and add-to-cart.</p>
+<p>Each <strong>Video</strong> block accepts a Shopify-hosted video, a direct <code>.mp4</code> URL, or a YouTube/Vimeo URL, plus a <strong>Cover image</strong>, a <strong>Caption</strong> and a <strong>Tagged product</strong>. Shoot at 1080 × 1920 (9:16), 10–30 seconds, under 20 MB. Vertical phone footage is exactly right.</p>
+<p><strong>Autoplay tiles silently</strong> only plays videos while they're on screen, to protect performance. <strong>Tiles visible</strong> is set separately for tablet/desktop and large desktop.</p>
+<div class="note"><strong>Always add a cover image.</strong> Shopify-hosted videos generate one automatically, but external videos don't — without a cover the tile shows a blank frame until the video downloads.</div>
+
+<h2 id="social-proof">Reviews &amp; social proof</h2>
+<h3>Testimonials</h3>
+<p>Written quotes. <strong>Layout</strong> is carousel or grid; <strong>Carousel effect</strong> chooses between a <em>Classic row</em> and <em>Spotlight</em>, which enlarges the centre card and fades its neighbours — that one pairs well with autoplay. An <strong>aggregate rating</strong> can sit above the heading ("4.9 from 2,400 reviews"). Each <strong>Testimonial</strong> block takes a rating, quote, name, role or location, a <strong>Verified badge</strong>, an avatar and an optional purchased product.</p>
+<h3>Photo reviews</h3>
+<p>A wall of customer photographs with ratings and captions, tap to zoom. Square or 4:5 images at 1080 px. Each block can link to a product.</p>
+<h3>Video testimonials</h3>
+<p>UGC-style customer videos with quotes and star ratings, opening in the same fullscreen story player as shoppable videos. 9:16 vertical, 10–45 seconds.</p>
+<h3>Logo list / press</h3>
+<p>Press logos or partner marks, as a centred row or a scrolling marquee. <strong>Grayscale until hover</strong> keeps a row of mismatched logos looking tidy. <strong>Pop name bubble on hover</strong> enlarges the focused logo and shows its name. Upload transparent PNG or SVG at roughly 300 × 120 px.</p>
+<h3>Instagram / UGC gallery</h3>
+<p>A grid or marquee of social images. Each <strong>Post</strong> block can carry a <strong>Tagged product</strong>, which turns it into a shoppable card with price and add-to-cart, or a post URL that overrides the product link. The handle link defaults to your Instagram URL from theme settings.</p>
+
+<h2 id="content-sections">Content sections</h2>
+<h3>Image with text</h3>
+<p>Image, video or YouTube/Vimeo on one side, content blocks on the other. Blocks include eyebrow, heading, text, a <strong>Checklist</strong> (one item per line), buttons, and a <strong>Stats row</strong> for three number-and-label pairs. <strong>Small accent image</strong> adds an overlapping corner image; <strong>Overlap content over image</strong> pulls the text panel across the photo.</p>
+<h3>Multicolumn</h3>
+<p>Two to six columns, each with an image or an icon, heading, text and a link. <strong>Image style</strong> can be full width, small icon-size or round. <strong>Show step numbers</strong> turns the whole section into a "How it works" sequence — the quickest way to explain a process without building anything custom.</p>
+<h3>Rich text</h3>
+<p>Blocks of eyebrow, heading, text and button on a plain colour scheme. <strong>Narrow content width</strong> keeps long paragraphs readable.</p>
+<h3>Scrolling text &amp; scrolling images</h3>
+<p><strong>Scrolling text</strong> is a marquee of phrases separated by a star, sparkle, dot, diamond, dash or your own emoji, with size, speed, direction, uppercase, italic and an outline text style. <strong>Scrolling images</strong> is the same idea with pictures — press features, UGC, certificates — height-matched automatically, so the images can be any width. Both pause on hover.</p>
+<h3>Blog posts</h3>
+<p>Pulls from a chosen blog, as a grid or scrollable carousel. Toggles for date, author and excerpt, plus a "View all" label.</p>
+<h3>Divider / spacer</h3>
+<p>Vertical space with an optional line, full-width or contained. Useful for separating two sections that share a colour scheme.</p>
+
+<h2 id="conversion">Conversion sections</h2>
+<h3>Before / after</h3>
+<p>A drag-to-compare slider, horizontal or vertical, with a starting position. Both images must share exactly the same size and framing — 1600 × 1200 px is a good default — or the comparison reads as a mistake.</p>
+<h3>Comparison table</h3>
+<p>The "us versus them" table. Name your column (or upload a logo instead) and up to two competitors. Each <strong>Feature row</strong> takes the feature name and, per column, a tick, a cross, or custom text. Keep the claims specific and honest — vague superiority reads as marketing, verifiable facts read as confidence.</p>
+<h3>FAQ</h3>
+<p>Accordion questions with chevron or plus icons, optionally two columns on desktop, with <strong>Open first question by default</strong>. <strong>Add FAQ SEO markup</strong> outputs structured data so answers can appear directly in search results — worth enabling. <strong>Category title</strong> blocks group questions into topics.</p>
+<h3>Countdown banner</h3>
+<p>Two timer types. <em>Fixed deadline</em> counts to a real date (<code>YYYY-MM-DD HH:MM</code>). <em>Evergreen</em> restarts per visitor and is stored in their browser. Choose whether an expired timer hides the section or shows 00:00:00.</p>
+<div class="note"><strong>On evergreen timers.</strong> They work, and they're also the easiest way to lose a customer's trust permanently. If you use one, make the offer genuinely available for that window.</div>
+<h3>Newsletter</h3>
+<p>Centred or split with an image. <strong>Reveal discount code on success</strong> shows a code after signup — create it in Admin → Discounts first. The <strong>Privacy note</strong> field sits under the input; a link to your privacy policy there is good practice and required in some markets.</p>
+<h3>Bought together</h3>
+<p>A cross-sell bundle with a combined price and one add-to-cart. Add a <strong>Product</strong> block per item; the first block can be set to <strong>Use the current product</strong> so it follows whichever product page it appears on. <strong>Selected by default</strong> controls which items are pre-ticked.</p>
+<h3>Recently viewed &amp; Product recommendations</h3>
+<p><strong>Recently viewed</strong> shows what this visitor browsed before, stored privately in their browser, and hides itself until there's something to show. <strong>Product recommendations</strong> uses Shopify's own engine — <em>Related</em> for similar products, <em>Complementary</em> for pairs-well-with, which you configure in Search &amp; Discovery.</p>
+<h3>Quick order list</h3>
+<p>A bulk order table for wholesale and repeat buyers, with quantities respecting B2B rules. <strong>Show to</strong> can restrict it to B2B customers only.</p>
+
+<h2 id="product">Product page</h2>
+<p>Section settings control the frame; everything inside the buy column is a block.</p>
+<table>
+  <tr><th>Setting</th><th>Notes</th></tr>
+  <tr><td>Desktop gallery layout</td><td>Thumbnails below, thumbnails left, or a 2-column grid.</td></tr>
+  <tr><td>Media aspect ratio</td><td>Square, 4:5, 3:4 or 4:3. Upload at 2048 × 2048 or 1600 × 2000 and keep every image the same ratio.</td></tr>
+  <tr><td>Gallery width (desktop)</td><td>How much of the row the images take.</td></tr>
+  <tr><td>Sticky gallery on desktop</td><td>Images stay put while the buy column scrolls. Good for long product pages.</td></tr>
+  <tr><td>Enable image zoom</td><td>Click to open a lightbox.</td></tr>
+  <tr><td>Variant picker style</td><td>Pills with colour swatches, or dropdowns. Pills read better up to about six options per attribute; beyond that use dropdowns.</td></tr>
+  <tr><td>Sticky add-to-cart bar</td><td>A slim bar that appears once the main button scrolls out of view.</td></tr>
+</table>
+
+<h2 id="product-blocks">Product page blocks</h2>
+<p>There are a lot of these. You won't want all of them — a page with every block enabled is exhausting to read. Start with title, price, variant picker, buy buttons and description, then add only what answers a question a customer actually asks.</p>
+<h4>Core</h4>
+<table>
+  <tr><th>Block</th><th>What it adds</th></tr>
+  <tr><td>Vendor &amp; SKU</td><td>Optional SKU display.</td></tr>
+  <tr><td>Title</td><td>Large or medium.</td></tr>
+  <tr><td>Price</td><td>Optional % OFF badge (<code>[percent]</code> is substituted into your badge text), tax-included note, and an installments teaser. The teaser is informative only — real providers appear at checkout.</td></tr>
+  <tr><td>Variant picker</td><td>No settings; style is set at section level.</td></tr>
+  <tr><td>Buy buttons</td><td>Quantity selector and dynamic checkout (Buy now).</td></tr>
+  <tr><td>Description</td><td>Can collapse behind "Read more" at a height you choose.</td></tr>
+  <tr><td>Separator line / Text</td><td>Spacing and free text.</td></tr>
+</table>
+<h4>Reassurance</h4>
+<table>
+  <tr><th>Block</th><th>What it adds</th></tr>
+  <tr><td>Star rating</td><td>Reads the <code>reviews.rating</code> metafield from Judge.me, Loox, Okendo and similar. <strong>Fallback text</strong> shows something like "Rated 4.9 by 2,000+ customers" when no app is installed — leave it empty to hide the block entirely instead.</td></tr>
+  <tr><td>Trust chips row</td><td>Four small icon-and-text chips.</td></tr>
+  <tr><td>Trust badges</td><td>Icons with text, or one badge image strip (transparent PNG, 800 × 96 px) which overrides them.</td></tr>
+  <tr><td>Stock status / scarcity</td><td>Real inventory. "Only X left" appears when stock reaches your <strong>Low-stock threshold</strong>, with an optional meter bar. It reflects actual stock — it can't be faked, which is the point.</td></tr>
+  <tr><td>Shipping &amp; returns</td><td>Three icon-and-line rows plus a link to your full policy page.</td></tr>
+  <tr><td>Delivery estimator</td><td>Calculates a delivery window from min/max days, an order-by cutoff hour and whether to skip weekends. <code>[from]</code> and <code>[to]</code> in the result text are replaced with dates. The postcode field is cosmetic — it shows the same estimate either way.</td></tr>
+  <tr><td>Testimonial rotator</td><td>Up to three rotating mini-quotes inside the buy box.</td></tr>
+  <tr><td>Back-in-stock alert</td><td>Appears only when the selected variant is sold out. Requests arrive in Admin under Customers as a contact submission.</td></tr>
+</table>
+<h4>Detail</h4>
+<table>
+  <tr><th>Block</th><th>What it adds</th></tr>
+  <tr><td>Product highlights</td><td>One per line. Can be overridden per product by a <code>custom.&lt;key&gt;</code> metafield.</td></tr>
+  <tr><td>Collapsible tab</td><td>Title plus content, or pull the content from a page. Repeatable.</td></tr>
+  <tr><td>Product tabs</td><td>A true tabbed panel, up to four. Tab 1 can show the product description. Leave a title empty to hide that tab.</td></tr>
+  <tr><td>Ingredients</td><td>Text plus an optional table — one row per line as <code>Name | Value</code>. Built for nutrition panels and material breakdowns.</td></tr>
+  <tr><td>How to use</td><td>Numbered steps, one per line.</td></tr>
+  <tr><td>Size chart</td><td>Links a page containing your size table, opened in a side drawer.</td></tr>
+  <tr><td>Offers &amp; coupons</td><td>Up to three offers with tap-to-copy codes, optionally as a swipeable strip.</td></tr>
+  <tr><td>Volume pricing</td><td>B2B quantity breaks. Invisible unless the customer is in a company location with volume pricing set.</td></tr>
+  <tr><td>Combined listing</td><td>Links between products grouped as a combined listing in admin.</td></tr>
+  <tr><td>Share &amp; wishlist</td><td>Share links and the wishlist heart.</td></tr>
+  <tr><td>Custom Liquid</td><td>For app snippets — review widgets, bundles, wishlist apps.</td></tr>
+</table>
+
+<h2 id="collection">Collection page</h2>
+<p><strong>Hero</strong> — show a banner using the collection's own image, with a <strong>Fallback hero image</strong> (2400 × 600 px) for collections that don't have one. <strong>Sub-category pill menu</strong> adds a scrollable row of related collections.</p>
+<p><strong>Filtering &amp; sorting</strong> — enable filters and choose <em>Sidebar</em> or <em>Drawer</em> on desktop. Which filters exist is configured in <strong>Admin → Search &amp; Discovery</strong>, not here.</p>
+<p><strong>Grid</strong> — products per page, columns on desktop and mobile, and <strong>Pagination</strong> as numbered pages, a "Load more" button, or infinite scroll.</p>
+<p>The <strong>Promo card in grid</strong> block injects a merchandising card between products at a position you choose, optionally double width. Match its image to your product card ratio (900 × 1200 px) so the grid doesn't break rhythm.</p>
+
+<h2 id="cart-drawer">Cart drawer</h2>
+<p>The slide-out cart, and the most feature-dense part of the theme. Note that the free shipping bar itself is configured in <strong>Theme settings → Cart</strong>, not here.</p>
+<table>
+  <tr><th>Group</th><th>What it does</th></tr>
+  <tr><td>Announcement inside cart</td><td>One line of text, e.g. "Orders placed before 2pm ship same day."</td></tr>
+  <tr><td>Upsells</td><td>Products from a chosen collection. Anything already in the cart is hidden automatically.</td></tr>
+  <tr><td>Steal deals</td><td>A flash-offer strip of discounted add-ons. Only the chosen collection is promoted — sitewide prices stay untouched. Create a matching code in Admin → Discounts with the same percentage, limited to that collection; it's applied automatically at checkout when a deal is added.</td></tr>
+  <tr><td>Tools</td><td>Discount code field, order note, gift message, and gift wrap. For gift wrap, create a product (e.g. $5) and select it — a checkbox then adds or removes it.</td></tr>
+  <tr><td>Trust row</td><td>Three icon-and-text items.</td></tr>
+  <tr><td>Summary</td><td>Total savings line, and <strong>Require terms agreement</strong> with a linked terms page.</td></tr>
+  <tr><td>Empty state</td><td>Text, a button and a quick links menu, so an empty cart still offers somewhere to go.</td></tr>
+</table>
+
+<h2 id="blog">Blog &amp; article</h2>
+<p><strong>Blog page</strong> — posts per page, columns, <strong>Feature first post full-width</strong>, tag filter pills, author and excerpt toggles.</p>
+<p><strong>Article page</strong> — featured image, author and share buttons.</p>
+
+<h2 id="wishlist">Wishlist</h2>
+<p>Products a visitor hearts are stored privately in their browser. No app and no customer account needed.</p>
+<ol>
+  <li>Create a page in <strong>Admin → Content → Pages</strong>, call it Wishlist.</li>
+  <li>In the theme editor set that page's template to <code>wishlist</code>.</li>
+  <li>In <strong>Header</strong>, turn on <strong>Show wishlist</strong> and select the page under <strong>Wishlist page</strong>.</li>
+</ol>
+<p>The section itself has heading, columns, and an empty-state heading, text and button.</p>
+
+<h2 id="contact">Contact form</h2>
+<p>A form builder. Add, rename and reorder field blocks: name, email, phone, text, number, date, link, dropdown, checkbox, message and paragraph. Each field's <strong>Label</strong> is also the field name in the email you receive, so name them for your own inbox, not just the visitor.</p>
+<p>Fields can be half or full width, required or optional, with placeholder and helper text. <strong>Consent text</strong> sits above the button — a good place for a privacy policy link. The optional <strong>info column</strong> holds an address, phone, email, hours and a Google Maps embed (Share → Embed a map → copy only the <code>src</code> URL).</p>
+
+<h2 id="other-pages">Search, 404 and cart page</h2>
+<p><strong>Search page</strong> — results per page, columns, filters and sorting.</p>
+<p><strong>404 page</strong> — heading, text and two buttons. Worth pointing one at your bestsellers.</p>
+<p><strong>Cart page</strong> — used when Theme settings → Cart type is set to <em>Page</em> rather than <em>Drawer</em>. Order note, discount field, gift wrap and message, express checkout buttons, trust row and payment icons.</p>
+
+<h2 id="overlays">Popup, age verifier, chat button</h2>
+<h3>Popup</h3>
+<p>Newsletter or promo. Triggers: after a delay, after scrolling a percentage, or on exit intent on desktop — whichever fires first wins. Six to ten seconds converts better than firing immediately. <strong>Don't show again for</strong> sets the cooldown in days. On mobile it stays compact to comply with Google's interstitial guidelines. <strong>Teaser tab text</strong> leaves a small tab behind after dismissal so the offer isn't lost.</p>
+<h3>Age verifier</h3>
+<p>Blocks the storefront until the visitor confirms their age, remembered on their device. <strong>Preview inside the theme editor</strong> is off by default so it doesn't block your own editing — remember to test it on the live preview. Changing <strong>Version</strong> asks every visitor again.</p>
+<h3>Chat button</h3>
+<p>WhatsApp, Messenger, or a custom link to any live chat or email. Set a pre-filled message, a greeting bubble and its delay, and whether it shows on desktop, mobile or both. If it sits bottom-right, move the back-to-top button to the left.</p>
+
+<h2 id="apps">Working with apps</h2>
+<p>Three ways to bring an app into a page:</p>
+<ul>
+  <li><strong>Apps section</strong> — hosts an app block anywhere on a page. The cleanest option when an app supports it.</li>
+  <li><strong>Custom Liquid section</strong> — paste an app's HTML or Liquid snippet as its own band.</li>
+  <li><strong>Custom Liquid block</strong> on the product page — for widgets that belong inside the buy column.</li>
+</ul>
+<p>Review apps are the common case. Install the app, then either add its app block or paste its snippet where you want the widget. Product card and product page ratings read the standard <code>reviews.rating</code> metafield, so most review apps light those up with no extra work.</p>
+
+<h2 id="darkmode">Dark mode</h2>
+<p>Turn on <strong>Show dark mode toggle</strong> in the Header section. A moon/sun button appears in the header — on phones it moves into the menu drawer where there's room. Every visitor starts on light; their choice is remembered on their device.</p>
+<p>Dark mode remaps every colour scheme rather than inverting the page, so your accent colours, badges and imagery stay intentional. It's worth previewing your home page in both.</p>
+
+<h2 id="faq">FAQ</h2>
+<h3>I published the theme and my home page looks empty</h3>
+<p>Section settings don't transfer between theme versions or installs. Open the theme editor and build the home page — the theme ships with a default arrangement you can start from and edit.</p>
+
+<h3>My mega menu isn't showing</h3>
+<p>Three things to check, in order. The menu item must have sub-items in Admin → Content → Menus. The Header must have a <strong>Mega menu</strong> block. And <strong>Menu item title</strong> must match the menu item's title <em>exactly</em>, including capitalisation. A mismatch fails silently.</p>
+
+<h3>The free shipping bar says one thing and checkout charges another</h3>
+<p><strong>Theme settings → Cart → Free shipping threshold</strong> is display only. It doesn't create a shipping rate. Set a matching free-shipping rate with a minimum order value in <strong>Settings → Shipping and delivery</strong>.</p>
+
+<h3>Product images look inconsistent in the grid</h3>
+<p>Set one <strong>Image aspect ratio</strong> in Theme settings → Product cards, then upload every product image at that ratio. Mixed ratios with "Adapt to image" produces a ragged grid.</p>
+
+<h3>My star ratings are empty</h3>
+<p>Ratings come from the <code>reviews.rating</code> metafield, which a review app fills in. Without one, turn on <strong>Show placeholder stars when no rating data</strong> for a neutral placeholder, or turn ratings off until you have reviews.</p>
+
+<h3>Videos aren't autoplaying</h3>
+<p>They play muted — browsers block autoplay with sound, and that's not something a theme can override. Also check the video is under the recommended file size; a large file may not have loaded yet.</p>
+
+<h3>A section scrolls sideways on my phone but not on desktop</h3>
+<p>That's the <strong>Phone layout</strong> setting, which several sections have. <em>Swipe row</em> turns the grid into a horizontal strip below 750 px; <em>Stacked</em> keeps the original layout.</p>
+
+<h3>How do I make a section full width?</h3>
+<p>Sections that support it have a <strong>Full width</strong> or <strong>Narrow width</strong> toggle. Overall page width is capped in <strong>Theme settings → Layout → Maximum page width</strong>.</p>
+
+<h3>Can I edit the theme code?</h3>
+<p>You can, but duplicate your theme first and edit the copy. Code changes are not covered by theme support, and they don't survive a theme update — you'd need to reapply them each time. For anything substantial, consider hiring a Shopify Partner.</p>
+
+<h3>My store feels slow</h3>
+<p>In order of impact: compress your images and respect the recommended file sizes; remove apps you're not using; don't set every image to eager loading; and keep video files under 20 MB. Image weight is almost always the cause.</p>
+
+<h2 id="support">Support</h2>
+<p>We fix bugs in the theme and answer questions about how it works. Get in touch through the contact form and we'll reply within two business days.</p>
+<p>What's covered: anything the theme itself does — a section not behaving as documented, a layout problem, a broken link, help finding the right setting.</p>
+<p>What isn't: custom code written for your store, third-party app behaviour, and general Shopify account questions, which Shopify's own support handles better than we can. If you need custom work, a Shopify Partner is the right call, and we're happy to point you in a sensible direction.</p>
+
+</main>
+</div>
+<footer><div class="wrap"><div></div><div>Prominent theme documentation</div></div></footer>
+</body>
+</html>
