@@ -35,7 +35,11 @@
 </head>
 <body>
 <div class="wrap">
-
+<script>
+  if (location.search.includes('sent=1')) {
+    document.write('<p style="padding:1rem 1.2rem;border-left:3px solid #3f4536;background:#f6f3ee;margin-bottom:2rem"><strong>Thanks — that\'s with us.</strong> You\'ll have a reply within two business days. Check your spam folder for our confirmation email.<\/p>');
+  }
+</script>
 <h1>Prominent — support</h1>
 <p class="lede">Tell us what's happening and we'll get back to you within two business days.</p>
 
@@ -72,7 +76,7 @@
 
   <input type="hidden" name="_autoresponse"
     value="Thanks — we've got your message about the Prominent theme and we'll reply within two business days. If it's urgent, just reply to this email and it will bump the thread. In the meantime, the documentation covers every section and setting.">
-
+<input type="hidden" name="_next" value="https://markatech.github.io/prominent-docs/support.html?sent=1">
   <div class="row">
     <div>
       <label for="first">First name <span class="req">*</span></label>
